@@ -1,0 +1,9 @@
+# 데이터 파일은 절대 커밋하지 않음 (퀀트킹 약관 + 개인 데이터 보호)
+*.csv
+*.xlsx
+*.xls
+data/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.DS_Store
